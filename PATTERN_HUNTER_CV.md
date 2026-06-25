@@ -95,9 +95,3 @@ The direction is clear: deeper BTC research, better validation, stronger workflo
 Most of my strongest quant and trading work is in private repos and research files because it includes strategy logic, backtests, and market research.
 
 I can walk through examples live without exposing sensitive strategy rules or proprietary details.
-
-## Contact / Links
-
-- GitHub: https://github.com/abvavg
-- Portfolio: [add link]
-- Email: [add email if desired]
